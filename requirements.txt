@@ -1,0 +1,51 @@
+# ==========================================================
+# Enterprise Knowledge Intelligence Platform (EKIP)
+# Runtime Dependencies
+# Python 3.10.2
+# ==========================================================
+
+# Backend
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Frontend
+streamlit==1.42
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-ollama
+
+# Embeddings
+sentence-transformers
+transformers
+huggingface-hub
+
+# Vector Database
+faiss-cpu
+
+# PDF
+pypdf
+
+# Environment
+python-dotenv
+
+# Validation
+pydantic
+
+# Upload
+python-multipart
+
+# Data
+numpy
+pandas
+
+# Utilities
+requests
+tqdm
+colorlog
+
+# Testing
+pytest
