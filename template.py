@@ -33,6 +33,7 @@ PACKAGES = [
     "models",
     "utils",
     "exceptions",
+    "logger",
 ]
 
 # Root files

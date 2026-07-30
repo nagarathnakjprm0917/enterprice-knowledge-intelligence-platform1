@@ -1,0 +1,47 @@
+[
+  {
+    "question": "How many casual leaves do employees get?",
+    "expected_file": "leave_policy.pdf",
+    "expected_keywords": ["Casual Leave", "6"]
+  },
+  {
+    "question": "How many annual leave days do employees receive?",
+    "expected_file": "leave_policy.pdf",
+    "expected_keywords": ["Annual Leave", "18"]
+  },
+  {
+    "question": "How many sick leave days are provided annually?",
+    "expected_file": "leave_policy.pdf",
+    "expected_keywords": ["Sick Leave", "12"]
+  },
+  {
+    "question": "What are the office working hours?",
+    "expected_file": "employee_handbook.pdf",
+    "expected_keywords": ["Office Hours", "9:00 AM", "6:00 PM"]
+  },
+  {
+    "question": "What is the lunch break timing?",
+    "expected_file": "employee_handbook.pdf",
+    "expected_keywords": ["Lunch Break", "1:00 PM", "2:00 PM"]
+  },
+  {
+    "question": "What class is used for domestic flights?",
+    "expected_file": "travel_policy.pdf",
+    "expected_keywords": ["Domestic Travel", "Economy Class"]
+  },
+  {
+    "question": "What are the rules for hotel accommodation?",
+    "expected_file": "travel_policy.pdf",
+    "expected_keywords": ["Hotel Accommodation"]
+  },
+  {
+    "question": "How should employees keep their passwords secure?",
+    "expected_file": "it_policy.pdf",
+    "expected_keywords": ["passwords", "secure"]
+  },
+  {
+    "question": "What should employees do when away from their computer?",
+    "expected_file": "it_policy.pdf",
+    "expected_keywords": ["Lock your computer"]
+  }
+]

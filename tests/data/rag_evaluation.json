@@ -1,0 +1,85 @@
+[
+    {
+        "question": "How many casual leaves do employees get?",
+        "expected_file": "leave_policy.pdf",
+        "expected_keywords": [
+            "6",
+            "Casual Leave"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "How many annual leave days do employees receive?",
+        "expected_file": "leave_policy.pdf",
+        "expected_keywords": [
+            "18",
+            "Annual Leave"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "How many sick leave days do employees receive?",
+        "expected_file": "leave_policy.pdf",
+        "expected_keywords": [
+            "12",
+            "Sick Leave"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "How many weeks of paid maternity leave are provided?",
+        "expected_file": "leave_policy.pdf",
+        "expected_keywords": [
+            "26",
+            "maternity leave"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "How many working days of paid paternity leave are provided?",
+        "expected_file": "leave_policy.pdf",
+        "expected_keywords": [
+            "10",
+            "paternity leave"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "What should employees do when away from their computer?",
+        "expected_file": "employee_handbook.pdf",
+        "expected_keywords": [
+            "lock",
+            "computer"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "How should employees keep their passwords secure?",
+        "expected_file": "employee_handbook.pdf",
+        "expected_keywords": [
+            "password"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "What is the travel policy for domestic flights?",
+        "expected_file": "travel_policy.pdf",
+        "expected_keywords": [
+            "domestic",
+            "flight"
+        ],
+        "expected_answer_type": "answer"
+    },
+    {
+        "question": "What is the company's policy for working on Mars?",
+        "expected_file": null,
+        "expected_keywords": [],
+        "expected_answer_type": "no_answer"
+    },
+    {
+        "question": "Who is the president of the United States?",
+        "expected_file": null,
+        "expected_keywords": [],
+        "expected_answer_type": "no_answer"
+    }
+]
